@@ -3,7 +3,7 @@ LaTeX is a high-quality typesetting system; it includes features designed for th
 ## How to Setup Latex
 ### Windows
 1. Install TexLive from [TUG (TeX Users Group)](https://tug.org/texlive/acquire-netinstall.html) or from [Chocolatey](https://tug.org/texlive/acquire-netinstall.html).
-    * Chocolatey will install the basic scheme by default. If this is the case install latekmk through tlmgr with the command:
+    * Chocolatey will install the basic scheme by default. If this is the case install latekmk through **tlmgr** with the command:
     `tlmgr install latexmk`
     * If installing from TUG than you can customize your installation. Latexmk is required for proper Vimtex integration.
 
