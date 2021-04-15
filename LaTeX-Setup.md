@@ -9,6 +9,8 @@ LaTeX is a high-quality typesetting system; it includes features designed for th
 3. Install a pdf reader (Sumatra is the default set in my .vimrc)
     * [SumatraPDF](https://github.com/sumatrapdfreader/sumatrapdf) is recommended and can be installed through [Chocolatey](https://chocolatey.org/packages/sumatrapdf.install)
 
+4. Install any desired linters or checkers (It is recommended to check for ALE compatibility)
+
 ### Ubuntu
 1. Install TexLive through apt
     * This will install the basic scheme.
@@ -18,3 +20,5 @@ LaTeX is a high-quality typesetting system; it includes features designed for th
 3. Install a pdf reader (Zathura is the default set in my .vimrc)
     * Zathura is recommended and can be installed through apt:
       `sudo apt install zathura`
+
+4. Install any desired linters or checkers (It is recommended to check for ALE compatibility)
